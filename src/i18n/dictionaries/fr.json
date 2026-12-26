@@ -1,0 +1,262 @@
+{
+  "metadata": {
+    "titleDefault": "L'Atelier des Gônes — Créations en bois, déco & mobilier sur mesure",
+    "titleTemplate": "%s | L'Atelier des Gônes",
+    "description": "Atelier artisanal lyonnais de création d'objets déco en bois, accessoires en stock, gamme sport automobile et mobilier sur mesure."
+  },
+  "brand": {
+    "subtitle": "Bois & Sur-mesure · Lyon",
+    "footerSubtitle": "Fait main · Région lyonnaise",
+    "logoAlt": "Logo L'Atelier des Gônes"
+  },
+  "nav": {
+    "shop": "Boutique",
+    "bespoke": "Sur-mesure",
+    "motorsport": "Sport Auto",
+    "atelier": "L'Atelier",
+    "quoteCta": "Demander un devis",
+    "quoteCtaMobile": "Demander un devis sur mesure",
+    "cartLabel": "Panier",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "footer": {
+    "description": "Objets en bois massif façonnés à la main, séries limitées autour du sport automobile et mobilier sur mesure imaginé avec vous.",
+    "shopHeading": "Boutique",
+    "atelierHeading": "L’Atelier",
+    "newsletterHeading": "Nouvelles de l’atelier",
+    "newsletterDescription": "Soyez prévenu en avant-première des nouvelles pièces en stock, éditions limitées et idées cadeaux.",
+    "newsletterPlaceholder": "votre@email.fr",
+    "newsletterLabel": "Votre adresse e-mail",
+    "newsletterCta": "S’inscrire",
+    "rights": "L’Atelier des Gônes. Tous droits réservés.",
+    "shopLinks": {
+      "all": "Toute la boutique",
+      "kitchen": "Planches & Cuisine",
+      "decor": "Déco & Accessoires",
+      "motorsport": "Collection Sport Auto"
+    },
+    "atelierLinks": {
+      "bespoke": "Mobilier sur mesure",
+      "quote": "Demander un devis",
+      "story": "L'histoire de l'atelier",
+      "shipping": "Livraison & Retours"
+    },
+    "legalLinks": {
+      "legal": "Mentions légales",
+      "terms": "CGV",
+      "privacy": "Confidentialité"
+    }
+  },
+  "hero": {
+    "eyebrow": "Atelier artisanal · Région lyonnaise",
+    "titleStart": "La justesse du geste, la chaleur du",
+    "titleAccent": "bois massif",
+    "description": "Planches de cuisine, objets déco et créations sport automobile disponibles en stock, aux côtés de meubles sur mesure façonnés à votre écoute.",
+    "primaryCta": "Découvrir la boutique",
+    "secondaryCta": "Imaginer un projet sur mesure",
+    "footnote": "Pièces uniques et petites séries · Livraison partout en France",
+    "photoPlaceholder": "Photo d’atelier à intégrer",
+    "materials": "Bois · Fer · Résine",
+    "quote": "« Quand il pose les mains sur le bois, tout devient limpide. »",
+    "quoteAuthor": "Thibault · Ébéniste & créateur — L’Atelier des Gônes",
+    "highlightEyebrow": "En stock à l’atelier",
+    "highlightTitle": "Planches, déco & circuits auto"
+  },
+  "reassurance": {
+    "ariaLabel": "Engagements de l'atelier",
+    "handmadeTitle": "Fait main près de Lyon",
+    "handmadeDescription": "Chaque pièce est façonnée à l'atelier.",
+    "woodTitle": "Bois massif sélectionné",
+    "woodDescription": "Chêne, noyer et essences durables.",
+    "stockTitle": "Pièces en stock rapides",
+    "stockDescription": "Préparées et expédiées sous 48 à 72h.",
+    "bespokeTitle": "Mobilier sur mesure",
+    "bespokeDescription": "Conçu à votre écoute, selon vos envies."
+  },
+  "featuredProducts": {
+    "eyebrow": "Disponible maintenant",
+    "title": "Les pièces en stock à l’atelier",
+    "description": "Objets déco, planches de cuisine et créations prêtes à être expédiées directement depuis notre atelier.",
+    "viewAll": "Voir toute la boutique",
+    "inStock": "En stock",
+    "outOfStock": "Épuisé"
+  },
+  "atelierStory": {
+    "eyebrow": "L’Atelier & Le Geste",
+    "title": "Discret dans la vie, souverain face au bois.",
+    "paragraph1": "Thibault n'est pas du genre à parler fort ni à imposer ses idées. Il écoute les vôtres, s'adapte à votre intérieur, et laisse ses mains faire le reste.",
+    "paragraph2": "Une fois devant son établi, chaque geste devient limpide : choix de l'essence, précision de l'assemblage, finition au millimètre — la même rigueur qui l'anime dans sa passion pour le sport automobile.",
+    "photoCaption": "Gros plan mains & outils à intégrer",
+    "photoQuote": "« Vous imaginez, il façonne. »",
+    "pillar1": {
+      "title": "À votre écoute",
+      "text": "Chaque projet part de vos envies et de votre espace."
+    },
+    "pillar2": {
+      "title": "Précision du geste",
+      "text": "Bois massif, métal et résine travaillés sans compromis."
+    },
+    "pillar3": {
+      "title": "Passion Sport Auto",
+      "text": "Circuits mythiques et trophées façonnés en bois massif."
+    },
+    "storyCta": "Découvrir l’atelier",
+    "motorsportCta": "Collection Sport Auto"
+  },
+  "bespokeShowcase": {
+    "eyebrow": "Sur-mesure",
+    "title": "Des meubles pensés pour votre intérieur",
+    "description": "Tables, buffets, meubles TV, verrières ou escaliers : nous concevons chaque pièce sur plan, exactement comme vous l'imaginez.",
+    "viewAll": "Voir nos réalisations",
+    "ctaTitle": "Vous avez un meuble ou un agencement en tête ?",
+    "ctaDescription": "Décrivez-nous vos dimensions, vos envies ou envoyez un simple croquis : nous revenons vers vous avec une proposition claire.",
+    "ctaButton": "Parler de votre projet"
+  },
+  "shop": {
+    "metaTitle": "Boutique — Pièces en bois disponibles en stock",
+    "metaDescription": "Découvrez nos planches de cuisine, objets déco en bois massif et tableaux de circuits automobiles disponibles en stock.",
+    "eyebrow": "La Boutique",
+    "title": "Créations disponibles en stock",
+    "description": "Chaque pièce est façonnée à la main dans notre atelier en région lyonnaise, prête à être expédiée sous 48 à 72h.",
+    "itemsCountSingular": "création disponible",
+    "itemsCountPlural": "créations disponibles",
+    "categories": {
+      "ariaLabel": "Filtrer par catégorie",
+      "all": "Tout voir",
+      "cuisine": "Planches & Cuisine",
+      "deco": "Déco & Accessoires",
+      "sport-auto": "Sport Auto"
+    }
+  },
+  "productDetail": {
+    "backToShop": "Retour à la boutique",
+    "woodLabel": "Matériaux",
+    "dimensionsLabel": "Dimensions",
+    "originLabel": "Fabrication",
+    "originValue": "Fait main · Région lyonnaise",
+    "addToCart": "Ajouter au panier",
+    "addedToCart": "Ajouté au panier",
+    "maxStockReached": "Stock maximum atteint dans le panier",
+    "shippingNote": "Pièce en stock — expédiée sous 48 à 72h",
+    "uniqueGrainNote": "Veinage du bois massif unique sur chaque exemplaire",
+    "securePaymentNote": "Paiement sécurisé par carte (Stripe)",
+    "relatedEyebrow": "Dans le même esprit",
+    "relatedTitle": "Autres pièces disponibles à l’atelier"
+  },
+  "bespokePage": {
+    "metaTitle": "Mobilier sur mesure — Tables, meubles & agencements en bois",
+    "metaDescription": "Tables rivière, meubles TV, buffets, verrières et agencements sur mesure fabriqués à la main en région lyonnaise. Demandez votre devis.",
+    "eyebrow": "Mobilier sur mesure",
+    "title": "Comme vous l’imaginez, façonné à l’atelier",
+    "description": "Chaque intérieur a ses contraintes et sa lumière. Nous concevons vos tables, meubles et agencements sur mesure en bois massif, acier et résine.",
+    "processEyebrow": "Comment ça se passe",
+    "processTitle": "Trois étapes simples, sans surprise",
+    "steps": [
+      {
+        "title": "Votre idée & vos mesures",
+        "description": "Vous nous décrivez votre projet, vos dimensions ou un simple croquis. Nous vous écoutons pour comprendre votre usage."
+      },
+      {
+        "title": "Essences & devis clair",
+        "description": "Nous validons ensemble le bois, les finitions et un chiffrage transparent avec un délai réaliste."
+      },
+      {
+        "title": "Fabrication & livraison",
+        "description": "Thibault façonne votre pièce à l'atelier près de Lyon, puis nous organisons la livraison ou la pose."
+      }
+    ],
+    "formEyebrow": "Demande de devis",
+    "formTitle": "Parlez-nous de votre projet",
+    "formDescription": "Quelques informations suffisent pour que nous puissions revenir vers vous rapidement avec une première estimation.",
+    "form": {
+      "nameLabel": "Votre nom *",
+      "namePlaceholder": "Camille Dupont",
+      "emailLabel": "Adresse e-mail *",
+      "emailPlaceholder": "camille@exemple.fr",
+      "phoneLabel": "Téléphone (optionnel)",
+      "phonePlaceholder": "06 12 34 56 78",
+      "typeLabel": "Type de projet *",
+      "typeOptions": [
+        "Table / Table rivière",
+        "Meuble TV / Buffet / Commode",
+        "Bureau sur mesure",
+        "Verrière / Claustra / Agencement",
+        "Autre création personnalisée"
+      ],
+      "dimensionsLabel": "Dimensions approximatives",
+      "dimensionsPlaceholder": "Ex : 200 × 95 cm",
+      "budgetLabel": "Budget indicatif",
+      "budgetOptions": [
+        "À définir ensemble",
+        "Moins de 1 000 €",
+        "1 000 € – 2 500 €",
+        "2 500 € – 5 000 €",
+        "Plus de 5 000 €"
+      ],
+      "messageLabel": "Décrivez votre envie *",
+      "messagePlaceholder": "Essence de bois souhaitée, style de pièce, délais envisagés...",
+      "responseNote": "Réponse sous 48h ouvrées · Sans engagement",
+      "submitCta": "Envoyer ma demande",
+      "successTitle": "Merci, votre demande est bien enregistrée",
+      "successDescription": "Nous étudions votre projet et revenons vers vous très vite pour en discuter ensemble.",
+      "sendAnother": "Envoyer une autre demande"
+    }
+  },
+  "atelierPage": {
+    "metaTitle": "L’Atelier — Notre histoire & savoir-faire bois à Lyon",
+    "metaDescription": "Découvrez l'histoire familiale de L'Atelier des Gônes en région lyonnaise : travail du bois massif, écoute et précision artisanale.",
+    "eyebrow": "Notre histoire",
+    "title": "Un atelier familial, porté par la matière et le calme du geste",
+    "paragraph1": "L’Atelier des Gônes est né près de Lyon d'une complémentarité toute simple : à l'établi, Thibault donne vie au bois massif avec une aisance naturelle ; côté organisation et accompagnement, l'atelier reste proche, humain et disponible à chaque étape.",
+    "paragraph2": "Thibault n'aime pas se mettre en avant. Ce qui le guide, c'est d'écouter ce que vous imaginez et de trouver la solution juste : le bon plateau de chêne ou de noyer, l'assemblage solide, la finition douce qui traverse les années.",
+    "paragraph3": "Entre les objets du quotidien prêts à offrir, le mobilier pensé sur mesure et sa passion pour le sport automobile, chaque pièce quitte l'atelier avec la même exigence de précision.",
+    "photoCaption": "Portrait discret de l’atelier à intégrer",
+    "photoQuote": "« Pas besoin de grands discours quand le bois est bien travaillé. »",
+    "valuesEyebrow": "Nos repères",
+    "valuesTitle": "Ce qui guide chaque création",
+    "values": [
+      {
+        "title": "Bois massif & durable",
+        "description": "Nous sélectionnons des essences nobles et des finitions respectueuses, conçues pour vieillir avec caractère."
+      },
+      {
+        "title": "Écoute & simplicité",
+        "description": "Un échange direct, honnête et sans jargon, que vous commandiez une planche en stock ou une table sur mesure."
+      },
+      {
+        "title": "Précision du détail",
+        "description": "Chant, ponçage, ajustement du métal ou de la résine : chaque millimètre compte avant que la pièce ne parte chez vous."
+      }
+    ],
+    "ctaTitle": "Envie de découvrir les pièces déjà prêtes ?",
+    "ctaDescription": "Parcourez nos créations en stock à l'atelier, prêtes à être expédiées ou offertes.",
+    "ctaButton": "Explorer la boutique"
+  },
+  "cartPage": {
+    "metaTitle": "Votre panier",
+    "eyebrow": "Commande",
+    "title": "Votre panier",
+    "emptyTitle": "Votre panier est vide",
+    "emptyDescription": "Découvrez nos planches de cuisine, objets déco et créations sport auto disponibles en stock à l'atelier.",
+    "browseShop": "Explorer la boutique",
+    "remove": "Retirer",
+    "continueShopping": "Continuer mes achats",
+    "summaryTitle": "Récapitulatif",
+    "subtotalLabel": "Sous-total",
+    "shippingLabel": "Livraison",
+    "shippingValue": "Calculée au paiement",
+    "totalLabel": "Total estimé",
+    "checkoutCta": "Passer au paiement sécurisé",
+    "checkoutLoading": "Redirection en cours...",
+    "checkoutError": "Impossible de démarrer le paiement pour le moment. Merci de réessayer.",
+    "secureNote": "Paiement sécurisé via Stripe · Expédition suivie"
+  },
+  "orderConfirmation": {
+    "metaTitle": "Commande confirmée",
+    "title": "Merci pour votre commande !",
+    "description": "Votre paiement a bien été validé. Vous allez recevoir un e-mail de confirmation et nous préparons votre pièce à l'atelier près de Lyon.",
+    "backToShop": "Retourner à la boutique",
+    "backHome": "Retour à l'accueil"
+  }
+}

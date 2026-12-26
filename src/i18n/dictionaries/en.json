@@ -1,0 +1,262 @@
+{
+  "metadata": {
+    "titleDefault": "L'Atelier des Gônes — Handcrafted wood decor & bespoke furniture",
+    "titleTemplate": "%s | L'Atelier des Gônes",
+    "description": "French woodworking workshop near Lyon crafting solid wood home decor, in-stock accessories, motorsport pieces and bespoke furniture."
+  },
+  "brand": {
+    "subtitle": "Wood & Bespoke · Lyon",
+    "footerSubtitle": "Handmade · Near Lyon, France",
+    "logoAlt": "L'Atelier des Gônes logo"
+  },
+  "nav": {
+    "shop": "Shop",
+    "bespoke": "Bespoke",
+    "motorsport": "Motorsport",
+    "atelier": "Workshop",
+    "quoteCta": "Request a quote",
+    "quoteCtaMobile": "Request a bespoke quote",
+    "cartLabel": "Cart",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "footer": {
+    "description": "Handcrafted solid wood objects, limited-edition motorsport creations and bespoke furniture shaped around your ideas.",
+    "shopHeading": "Shop",
+    "atelierHeading": "Workshop",
+    "newsletterHeading": "From the workshop",
+    "newsletterDescription": "Get early access to newly stocked pieces, limited editions and thoughtful gift ideas.",
+    "newsletterPlaceholder": "your@email.com",
+    "newsletterLabel": "Your email address",
+    "newsletterCta": "Subscribe",
+    "rights": "L’Atelier des Gônes. All rights reserved.",
+    "shopLinks": {
+      "all": "Shop all",
+      "kitchen": "Boards & Kitchen",
+      "decor": "Decor & Accessories",
+      "motorsport": "Motorsport Collection"
+    },
+    "atelierLinks": {
+      "bespoke": "Bespoke furniture",
+      "quote": "Request a quote",
+      "story": "Our story",
+      "shipping": "Shipping & Returns"
+    },
+    "legalLinks": {
+      "legal": "Legal notice",
+      "terms": "Terms of sale",
+      "privacy": "Privacy policy"
+    }
+  },
+  "hero": {
+    "eyebrow": "Artisanal workshop · Near Lyon, France",
+    "titleStart": "Precision of craft, warmth of",
+    "titleAccent": "solid wood",
+    "description": "Kitchen boards, home decor and motorsport creations ready to ship, alongside custom-made furniture crafted around your vision.",
+    "primaryCta": "Explore the shop",
+    "secondaryCta": "Start a bespoke project",
+    "footnote": "One-of-a-kind pieces & small batches · Tracked shipping",
+    "photoPlaceholder": "Workshop photo coming soon",
+    "materials": "Wood · Steel · Resin",
+    "quote": "“The moment his hands touch wood, everything becomes effortless.”",
+    "quoteAuthor": "Thibault · Woodworker & maker — L’Atelier des Gônes",
+    "highlightEyebrow": "In stock now",
+    "highlightTitle": "Boards, decor & racing circuits"
+  },
+  "reassurance": {
+    "ariaLabel": "Workshop commitments",
+    "handmadeTitle": "Handmade near Lyon",
+    "handmadeDescription": "Every piece is shaped in our workshop.",
+    "woodTitle": "Selected solid wood",
+    "woodDescription": "Oak, walnut and lasting hardwoods.",
+    "stockTitle": "Fast dispatch on stock",
+    "stockDescription": "Packed and shipped within 48 to 72h.",
+    "bespokeTitle": "Bespoke furniture",
+    "bespokeDescription": "Designed around your space and wishes."
+  },
+  "featuredProducts": {
+    "eyebrow": "Ready to ship",
+    "title": "In-stock pieces from the workshop",
+    "description": "Home decor, kitchen boards and handcrafted gifts ready to ship straight from our studio.",
+    "viewAll": "Browse full shop",
+    "inStock": "In stock",
+    "outOfStock": "Sold out"
+  },
+  "atelierStory": {
+    "eyebrow": "Workshop & Craft",
+    "title": "Quiet by nature, unmistakable with wood.",
+    "paragraph1": "Thibault never seeks the spotlight or forces his own vision. He listens to yours, adapts to your home, and lets his hands speak for him.",
+    "paragraph2": "At the workbench, every movement becomes effortless: selecting the grain, dialing in every joint, perfecting each finish — with the same quiet precision he loves in motorsport.",
+    "photoCaption": "Close-up hands & tools photo coming soon",
+    "photoQuote": "“You imagine it, he shapes it.”",
+    "pillar1": {
+      "title": "Built around you",
+      "text": "Every piece begins with your wishes and your space."
+    },
+    "pillar2": {
+      "title": "Quiet precision",
+      "text": "Solid wood, steel and resin crafted without shortcuts."
+    },
+    "pillar3": {
+      "title": "Motorsport spirit",
+      "text": "Iconic racing circuits and trophies carved in solid wood."
+    },
+    "storyCta": "Meet the workshop",
+    "motorsportCta": "Motorsport Collection"
+  },
+  "bespokeShowcase": {
+    "eyebrow": "Bespoke",
+    "title": "Furniture shaped for your home",
+    "description": "Dining tables, media units, partitions or stairs: every custom piece is built to order, exactly as you picture it.",
+    "viewAll": "Explore bespoke work",
+    "ctaTitle": "Have a custom piece in mind?",
+    "ctaDescription": "Share your dimensions, wood preferences or a rough sketch — we will get back to you with a clear, tailored quote.",
+    "ctaButton": "Discuss your project"
+  },
+  "shop": {
+    "metaTitle": "Shop — In-stock handcrafted wooden pieces",
+    "metaDescription": "Browse our solid wood cutting boards, home decor and motorsport circuit wall art ready to ship from our workshop.",
+    "eyebrow": "The Shop",
+    "title": "In-stock creations",
+    "description": "Every piece is handcrafted in our workshop near Lyon and ready to ship within 48 to 72 hours.",
+    "itemsCountSingular": "creation available",
+    "itemsCountPlural": "creations available",
+    "categories": {
+      "ariaLabel": "Filter by category",
+      "all": "View all",
+      "cuisine": "Boards & Kitchen",
+      "deco": "Decor & Accessories",
+      "sport-auto": "Motorsport"
+    }
+  },
+  "productDetail": {
+    "backToShop": "Back to shop",
+    "woodLabel": "Materials",
+    "dimensionsLabel": "Dimensions",
+    "originLabel": "Crafted in",
+    "originValue": "Handmade · Near Lyon, France",
+    "addToCart": "Add to cart",
+    "addedToCart": "Added to cart",
+    "maxStockReached": "Maximum stock reached in cart",
+    "shippingNote": "In stock — dispatched within 48 to 72 hours",
+    "uniqueGrainNote": "Natural solid wood grain unique to each piece",
+    "securePaymentNote": "Secure card checkout powered by Stripe",
+    "relatedEyebrow": "You may also like",
+    "relatedTitle": "More pieces in stock"
+  },
+  "bespokePage": {
+    "metaTitle": "Bespoke Furniture — Custom tables, cabinets & woodwork",
+    "metaDescription": "Custom river tables, media units, partitions and solid wood furniture handcrafted near Lyon, France. Request a tailored quote.",
+    "eyebrow": "Bespoke Furniture",
+    "title": "Shaped around your space and vision",
+    "description": "Every home has its own proportions and light. We craft custom tables, furniture and interior woodwork in solid wood, steel and resin.",
+    "processEyebrow": "How it works",
+    "processTitle": "Three simple steps, clear from start to finish",
+    "steps": [
+      {
+        "title": "Your vision & measurements",
+        "description": "Share your ideas, rough dimensions or a sketch. We listen first to understand how you will live with the piece."
+      },
+      {
+        "title": "Timber & transparent quote",
+        "description": "Together we confirm the wood species, finishes and a clear quote with an honest timeline."
+      },
+      {
+        "title": "Crafted & delivered",
+        "description": "Thibault builds your piece by hand in our workshop near Lyon before we arrange careful delivery."
+      }
+    ],
+    "formEyebrow": "Request a quote",
+    "formTitle": "Tell us about your project",
+    "formDescription": "Just a few details are enough for us to get back to you promptly with an initial estimate.",
+    "form": {
+      "nameLabel": "Your name *",
+      "namePlaceholder": "Alex Martin",
+      "emailLabel": "Email address *",
+      "emailPlaceholder": "alex@example.com",
+      "phoneLabel": "Phone (optional)",
+      "phonePlaceholder": "+33 6 12 34 56 78",
+      "typeLabel": "Project type *",
+      "typeOptions": [
+        "Dining table / River table",
+        "Media unit / Sideboard",
+        "Custom desk",
+        "Wood screen / Partition / Fitting",
+        "Other custom creation"
+      ],
+      "dimensionsLabel": "Approximate dimensions",
+      "dimensionsPlaceholder": "e.g. 200 × 95 cm",
+      "budgetLabel": "Estimated budget",
+      "budgetOptions": [
+        "To be discussed together",
+        "Under €1,000",
+        "€1,000 – €2,500",
+        "€2,500 – €5,000",
+        "Over €5,000"
+      ],
+      "messageLabel": "Describe your project *",
+      "messagePlaceholder": "Preferred wood species, room style, desired timeframe...",
+      "responseNote": "Reply within 48 business hours · No obligation",
+      "submitCta": "Send my request",
+      "successTitle": "Thank you, your request has been received",
+      "successDescription": "We are reviewing your project and will get back to you shortly to discuss the next steps.",
+      "sendAnother": "Send another request"
+    }
+  },
+  "atelierPage": {
+    "metaTitle": "The Workshop — Our story & woodworking craft near Lyon",
+    "metaDescription": "Meet L'Atelier des Gônes, a family woodworking studio near Lyon dedicated to solid wood decor, motorsport pieces and bespoke furniture.",
+    "eyebrow": "Our story",
+    "title": "A family workshop shaped by solid timber and quiet precision",
+    "paragraph1": "L’Atelier des Gônes was born near Lyon from a simple partnership: at the workbench, Thibault shapes solid wood with effortless focus, while day-to-day care and client follow-up keep the studio warm, responsive and personal.",
+    "paragraph2": "Thibault has never been one to seek the spotlight. What drives him is listening to what you picture and finding the right way to build it: the right oak or walnut slab, clean joinery, and a lasting finish.",
+    "paragraph3": "From everyday wooden pieces ready to gift to custom-made furniture and his passion for motorsport, every creation leaves the workshop with the same quiet discipline.",
+    "photoCaption": "Workshop portrait coming soon",
+    "photoQuote": "“Good woodwork doesn't need to shout.”",
+    "valuesEyebrow": "Our principles",
+    "valuesTitle": "What guides every piece",
+    "values": [
+      {
+        "title": "Lasting solid wood",
+        "description": "We hand-pick hardwoods and natural finishes crafted to age gracefully in your home."
+      },
+      {
+        "title": "Honest listening",
+        "description": "Clear, human conversation from start to finish — whether for an in-stock gift or a custom table."
+      },
+      {
+        "title": "Detail-driven craft",
+        "description": "Every edge, joint, steel accent or resin pour is dialed in before a piece ever leaves the bench."
+      }
+    ],
+    "ctaTitle": "Ready to browse pieces currently in stock?",
+    "ctaDescription": "Explore our handcrafted boards, decor and motorsport pieces ready to ship.",
+    "ctaButton": "Explore the shop"
+  },
+  "cartPage": {
+    "metaTitle": "Your cart",
+    "eyebrow": "Order",
+    "title": "Your cart",
+    "emptyTitle": "Your cart is empty",
+    "emptyDescription": "Browse our handcrafted boards, home decor and motorsport creations currently in stock.",
+    "browseShop": "Explore the shop",
+    "remove": "Remove",
+    "continueShopping": "Continue shopping",
+    "summaryTitle": "Order summary",
+    "subtotalLabel": "Subtotal",
+    "shippingLabel": "Shipping",
+    "shippingValue": "Calculated at checkout",
+    "totalLabel": "Estimated total",
+    "checkoutCta": "Proceed to secure checkout",
+    "checkoutLoading": "Redirecting...",
+    "checkoutError": "Unable to start checkout right now. Please try again.",
+    "secureNote": "Secure payment via Stripe · Tracked delivery"
+  },
+  "orderConfirmation": {
+    "metaTitle": "Order confirmed",
+    "title": "Thank you for your order!",
+    "description": "Your payment has been confirmed. You will receive an email receipt shortly while we carefully prepare your piece at our workshop near Lyon.",
+    "backToShop": "Back to shop",
+    "backHome": "Back to home"
+  }
+}
